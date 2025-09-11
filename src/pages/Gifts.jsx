@@ -74,7 +74,10 @@ export default function Gifts() {
 
                         {/* Arabic Dua */}
                         <div className="space-y-2">
-                            <p className="font-arabic text-lg text-gray-800">
+                            <p className="text-gray-600 text-sm">
+                                Kehadiran Bapak/Ibu/Saudara/i merupakan hadiah terbaik bagi kami. Tetapi jika memberi merupakan tanda kasih, kami dengan senang hati menerimanya. Semoga kebaikan, keberkahan dan kesehatan selalu diberikan kepada kita semua. Aamiin...
+                            </p>
+                            <p className="font-arabic text-lg text-gray-800 pt-8">
                                 جزاكم الله خيرا وبارك الله فيكم
                             </p>
                             <p className="text-gray-600 italic text-sm">

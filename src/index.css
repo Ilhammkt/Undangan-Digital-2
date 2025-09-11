@@ -5,8 +5,24 @@
 .line-clamp-2 {
   display: -webkit-box;
   -webkit-line-clamp: 2;
+  line-clamp: 2; /* Properti standar */
   -webkit-box-orient: vertical;
   overflow: hidden;
+}
+
+/* Kecilkan ukuran panah */
+.swiper-button-next,
+.swiper-button-prev {
+  width: 30px;   /* lebar tombol */
+  height: 30px;  /* tinggi tombol */
+}
+
+/* Kecilkan ikon panah di dalamnya */
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  font-size: 18px;   /* default 44px, dikecilkan */
+  color: #e11d48;    /* ganti warna (contoh: rose-600) */
+  font-weight: bold;
 }
 
 @layer base {

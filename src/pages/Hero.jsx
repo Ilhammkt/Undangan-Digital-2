@@ -4,6 +4,10 @@ import { useEffect, useState } from 'react';
 import config from '@/config/config';
 import { formatEventDate } from '@/lib/formatEventDate';
 import { safeBase64 } from '@/lib/base64';
+import { Swiper, SwiperSlide } from "swiper/react";
+import "swiper/css";
+import "swiper/css/navigation";
+import { Navigation } from "swiper/modules";
 
 export default function Hero() {
     const [guestName, setGuestName] = useState('');
@@ -51,7 +55,7 @@ export default function Hero() {
                     className="space-y-6 relative z-10"
                 >
 
-                    <div className="pt-20">
+                    <div className="pt-72">
                         <motion.p
                             initial={{ opacity: 0 }}
                             animate={{ opacity: 1 }}
@@ -157,6 +161,39 @@ export default function Hero() {
                         </motion.p>
                     </div>
                 </motion.div>
+
+                {/* Slider Foto Pengantin */}
+                <div className="w-full max-w-xl mx-auto mt-12 px-2">
+                <Swiper
+                    modules={[Navigation]}
+                    navigation
+                    spaceBetween={20}
+                    slidesPerView={1}
+                    className="rounded-xl overflow-hidden"
+                >
+                    <SwiperSlide>
+                    <img
+                        src="/images/bg-wedding.jpg"
+                        alt="Pengantin 1"
+                        className="w-full h-auto object-cover"
+                    />
+                    </SwiperSlide>
+                    <SwiperSlide>
+                    <img
+                        src="/images/bg-hero.jpg"
+                        alt="Pengantin 2"
+                        className="w-full h-auto object-cover"
+                    />
+                    </SwiperSlide>
+                    <SwiperSlide>
+                    <img
+                        src="/images/image.jpg"
+                        alt="Pengantin 3"
+                        className="w-full h-auto object-cover"
+                    />
+                    </SwiperSlide>
+                </Swiper>
+                </div>
             </section>
         </>
     )

@@ -36,7 +36,7 @@ const config = {
       }
     ],
     audio: {
-      src: "/audio/aku-memilihmu.mp3", // or /audio/nature-sound.mp3
+      src: "/audio/A-Whole-New-World.mp3", // or /audio/nature-sound.mp3
       title: "Fulfilling Humming", // or Nature Sound
       autoplay: true,
       loop: true

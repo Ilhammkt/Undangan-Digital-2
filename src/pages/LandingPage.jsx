@@ -2,7 +2,7 @@
 import config from '@/config/config';
 import { formatEventDate } from '@/lib/formatEventDate';
 import { motion } from 'framer-motion';
-import { Calendar, Clock } from 'lucide-react';
+import { Calendar, Clock, Heart } from 'lucide-react';
 import { useState } from 'react';
 
 const LandingPage = (props) => {
@@ -16,7 +16,7 @@ const LandingPage = (props) => {
     }
   };
 
-  const bgPosition = '48% 56%'; // contoh: 'center top', 'center 15%', 'center 30%', '20% 10%', dst.
+  const bgPosition = '48% 64%'; // contoh: 'center top', 'center 15%', 'center 30%', '20% 10%', dst.
   const bgZoom = 1.2; // 1 = normal, 1.2 = zoom in, 0.8 = zoom out
 
   return (
@@ -48,9 +48,11 @@ const LandingPage = (props) => {
         {/* Card Container */}
         <div className="backdrop-blur-sm bg-white/50 p-6 sm:p-8 md:p-10 rounded-2xl border border-rose-100/50 shadow-xl">
           {/* Top Decorative Line */}
-          <div className="flex items-center justify-center gap-3 mb-6 sm:mb-8">
+          <div className="flex items-center justify-center gap-3 mb-1 sm:mb-2">
             <div className="h-px w-12 sm:w-16 bg-rose-400/50" />
-            <div className="w-2 h-2 rounded-full bg-rose-300" />
+            <div className="text-rose-400">
+              <Heart className="w-4 h-4" fill="currentColor" />
+            </div>
             <div className="h-px w-12 sm:w-16 bg-rose-400/50" />
           </div>
 
@@ -61,10 +63,9 @@ const LandingPage = (props) => {
             transition={{ delay: 0.3 }}
             className="flex flex-col gap-4 mb-6 sm:mb-8 items-center"
           >
-            <div className="inline-flex flex-col items-center space-y-1 px-4 sm:px-6 py-2 sm:py-3 rounded-xl">
-              <Calendar className="w-5 h-5 text-rose-400" />
+            <div className="inline-flex flex-col items-center text-center space-y-1 px-4 sm:px-6 py-2 sm:py-3 rounded-xl">
               <p className="text-xl text-gray-700 font-medium">
-                {formatEventDate(config.data.date)}
+                Celebriting Our Wedding
               </p>
             </div>
 
@@ -89,7 +90,6 @@ const LandingPage = (props) => {
                 <span className="text-rose-400 mx-2 sm:mx-3">&</span>
                 {config.data.groomName}
               </h1>
-              <div className="h-px w-16 sm:w-24 mx-auto bg-rose-200" />
             </div>
           </motion.div>
 
